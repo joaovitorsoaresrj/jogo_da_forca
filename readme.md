@@ -27,54 +27,19 @@ Para rodar este projeto, você precisa ter o **Python 3.x** instalado em sua má
 
    ```python
    # palavras.py
-   lista_palavras = [
-       "python",
-       "desenvolvimento",
-       "tecnologia",
-       "logica",
-       "computador"
-   ]
-
-Gemini said
-Aqui está o código fonte do README.md. Você pode clicar no botão de copiar no canto da caixa e colar direto no seu arquivo.
+    lista_palavras = [
+        "gato", "casa", "bola", "mesa", "pato",
+        "livro", "porta", "janela", "pao", "rio",
+        "sol", "lua", "flor", "vento", "neve",
+        "sapo", "urso", "tigre", "zebra", "peixe",
+        "cachorro", "banana", "escola", "cidade", "familia",
+        "montanha", "praia", "sorvete", "cadeira", "geladeira",
+        "borboleta", "jardim", "telefone", "presente", "viagem",
+        "hospital", "navio", "relogio", "macaco", "tartaruga"
+    ]
 
 Markdown
-# 🔤 Jogo da Forca (Hangman Game)
 
-Um jogo da forca clássico, simples e interativo, desenvolvido em **Python**. O objetivo é adivinhar a palavra secreta escolhida aleatoriamente pelo sistema, chutando uma letra de cada vez.
-
-## 🚀 Funcionalidades
-
-- **Seleção Aleatória:** O jogo escolhe uma palavra aleatória de uma lista externa.
-- **Validação de Entrada:**
-  - Impede a entrada de mais de uma letra por vez.
-  - Impede entradas vazias.
-  - Avisa se a letra já foi tentada anteriormente.
-  - Normaliza entradas (converte maiúsculas para minúsculas).
-- **Interface Limpa:** O terminal é limpo a cada rodada para manter a visualização organizada.
-- **Sistema de Replay:** Permite jogar novamente sem precisar reiniciar o script.
-- **Feedback Visual:** Mostra quais letras foram acertadas e a lista de erros.
-
-## 📋 Pré-requisitos
-
-Para rodar este projeto, você precisa ter o **Python 3.x** instalado em sua máquina.
-
-## 🔧 Instalação e Configuração
-
-1. **Clone o repositório** ou baixe o arquivo do código principal.
-
-2. **Crie o arquivo de palavras:**
-   O código importa uma lista de um arquivo externo. Crie um arquivo chamado `palavras.py` na mesma pasta do script principal com o seguinte conteúdo:
-
-   ```python
-   # palavras.py
-   lista_palavras = [
-       "python",
-       "desenvolvimento",
-       "tecnologia",
-       "logica",
-       "computador"
-   ]
 ## ▶️ Como Executar
 Abra o seu terminal na pasta do projeto e execute o comando abaixo (substitua pelo nome que você salvou o script principal):
 
