@@ -38,12 +38,10 @@ Para rodar este projeto, você precisa ter o **Python 3.x** instalado em sua má
         "hospital", "navio", "relogio", "macaco", "tartaruga"
     ]
 
-Markdown
+
 
 ## ▶️ Como Executar
 Abra o seu terminal na pasta do projeto e execute o comando abaixo (substitua pelo nome que você salvou o script principal):
-
-Bash
 python jogo_forca.py
 
 ## ⚠️ Compatibilidade de Sistema (Windows vs Linux/Mac)
